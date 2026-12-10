@@ -52,7 +52,7 @@ export const phrases: Phrase[] = [
   {
     id: "salmo-23",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Salmo 23:1",
     text: "Jehová es mi pastor, nada me faltará.",
     reflection: "Confiar no elimina las necesidades, pero cambia la forma de mirarlas.",
@@ -60,7 +60,7 @@ export const phrases: Phrase[] = [
   {
     id: "proverbios-respuesta",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Proverbios 15:1",
     text: "La blanda respuesta quita la ira, mas la palabra áspera hace subir el furor.",
     reflection: "Una pausa antes de responder puede salvar una relación.",
@@ -68,7 +68,7 @@ export const phrases: Phrase[] = [
   {
     id: "mateo-pacificadores",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Mateo 5:9",
     text: "Bienaventurados los pacificadores.",
     reflection: "Buscar la paz también requiere valor y cuidado por los demás.",
@@ -76,7 +76,7 @@ export const phrases: Phrase[] = [
   {
     id: "salmo-quietud",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Salmo 46:10",
     text: "Estad quietos, y conoced que yo soy Dios.",
     reflection: "A veces, hacer una pausa ayuda a recuperar perspectiva.",
@@ -84,7 +84,7 @@ export const phrases: Phrase[] = [
   {
     id: "filipenses-confianza",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Filipenses 4:6",
     text: "Por nada estéis afanosos.",
     reflection: "No tienes que cargar cada preocupación en soledad.",
@@ -92,7 +92,7 @@ export const phrases: Phrase[] = [
   {
     id: "juan-amor-primero",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "1 Juan 4:19",
     text: "Nosotros le amamos á él, porque él nos amó primero.",
     reflection: "El amor recibido puede convertirse en amor que damos.",
@@ -100,7 +100,7 @@ export const phrases: Phrase[] = [
   {
     id: "corintios-caridad",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "1 Corintios 13:4",
     text: "La caridad es sufrida, es benigna.",
     reflection: "El amor se reconoce por la paciencia y la bondad cotidianas.",
@@ -108,7 +108,7 @@ export const phrases: Phrase[] = [
   {
     id: "proverbios-amistad",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Proverbios 17:17",
     text: "En todo tiempo ama el amigo.",
     reflection: "La amistad se hace visible cuando acompañamos de verdad.",
@@ -116,7 +116,7 @@ export const phrases: Phrase[] = [
   {
     id: "eclesiastes-tiempo",
     category: "Biblia",
-    author: "Biblia, Reina-Valera 1909",
+    author: "Biblia",
     source: "Eclesiastés 3:1",
     text: "Todo tiene su tiempo.",
     reflection: "No todo florece a la vez; respeta tu propio proceso.",
