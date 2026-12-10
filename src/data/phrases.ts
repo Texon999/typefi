@@ -6,7 +6,7 @@ export const phrases: Phrase[] = [
     category: "Filosofía",
     author: "Séneca, filósofo",
     source: "Sobre la brevedad de la vida",
-    text: "No es que tengamos poco tiempo, es que perdemos mucho.",
+    text: "No es que tengamos poco tiempo, sino que perdemos mucho.",
     reflection: "Antes de pedir más horas, observa en qué se van las que ya tienes.",
   },
   {
@@ -62,7 +62,7 @@ export const phrases: Phrase[] = [
     category: "Biblia",
     author: "Biblia",
     source: "Proverbios 15:1",
-    text: "La blanda respuesta quita la ira, mas la palabra áspera hace subir el furor.",
+    text: "La blanda respuesta quita la ira; mas la palabra áspera hace subir el furor.",
     reflection: "Una pausa antes de responder puede salvar una relación.",
   },
   {
@@ -94,7 +94,7 @@ export const phrases: Phrase[] = [
     category: "Biblia",
     author: "Biblia",
     source: "1 Juan 4:19",
-    text: "Nosotros le amamos á él, porque él nos amó primero.",
+    text: "Nosotros le amamos a él, porque él nos amó primero.",
     reflection: "El amor recibido puede convertirse en amor que damos.",
   },
   {

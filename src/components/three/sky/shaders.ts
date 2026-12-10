@@ -112,7 +112,7 @@ void main() {
   float twinkle = 1.0 - aT.y * (0.5 + 0.5 * sin(uTime * aT.x + aP.z));
   float inX = 1.0 - smoothstep(uMask.z * 0.55, uMask.z * 1.3, abs(pos.x - uMask.x));
   float inY = 1.0 - smoothstep(uMask.w * 0.55, uMask.w * 1.3, abs(pos.y - uMask.y));
-  float dim = mix(1.0, 0.42, inX * inY);
+  float dim = mix(1.0, 0.0, inX * inY);
 
   vColor = aColor;
   vAlpha = aP.w * twinkle * dim * (1.0 + uEnergy * 0.18);
