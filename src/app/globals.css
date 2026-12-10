@@ -111,7 +111,8 @@ input:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .dim,
 .app-footer { color: var(--dim); font-size: 1.15rem; }
 .metrics-header { min-height: 1.4em; overflow: hidden; white-space: nowrap; }
-.practice-source { min-height: 1.15em; }
+.practice-source { min-height: 1.15em; display: flex; justify-content: center; flex-wrap: wrap; gap: 0 0.35em; }
+.practice-source__author { color: var(--text); }
 .typing-hint { color: #ff8f9e; animation: hint-pulse 1.6s ease-in-out infinite; }
 
 @keyframes hint-pulse {
@@ -175,7 +176,9 @@ input:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
 .stats-card__value { display: block; color: #fff; font-size: 1.5rem; font-weight: 400; }
 .reflection-quote { margin: 0; border-left: 2px solid var(--gold); padding-left: 1rem; line-height: 1.6; }
 .reflection-quote__text { display: block; color: var(--text); }
-.reflection-quote footer { margin-top: 0.25rem; color: var(--dim); }
+.reflection-quote__attribution { display: grid; gap: 0.1rem; margin-top: 0.4rem; font-style: normal; }
+.reflection-quote__author { color: var(--text); }
+.reflection-quote__source { color: var(--dim); font-size: 0.9em; }
 .reflection-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.5rem; }
 .button { border: 1px solid #30363d; border-radius: 6px; padding: 0.5rem 1rem; background: none; color: var(--text); cursor: pointer; }
 .button--primary { border-color: var(--blue); background: var(--blue); color: var(--bg); }

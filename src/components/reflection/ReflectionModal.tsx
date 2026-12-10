@@ -52,7 +52,10 @@ export function ReflectionModal({ open, phrase, stats, countdown, onRepeat, onNe
             <StatsCard stats={stats} />
             <blockquote className="reflection-quote">
               <span className="reflection-quote__text">{phrase.reflection}</span>
-              <footer>{phrase.source}</footer>
+              <footer className="reflection-quote__attribution">
+                <cite className="reflection-quote__author">{phrase.author}</cite>
+                <span className="reflection-quote__source">{phrase.source}</span>
+              </footer>
             </blockquote>
             <div className="reflection-actions">
               <button className="button" onClick={onRepeat} type="button">Repetir</button>

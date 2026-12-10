@@ -136,7 +136,11 @@ export default function HomePage() {
                 Corrige las letras en rojo para terminar la frase.
               </span>
             ) : (
-              phrase.source
+              <>
+                <span className="practice-source__author">{phrase.author}</span>
+                <span aria-hidden="true"> · </span>
+                <span>{phrase.source}</span>
+              </>
             )}
           </div>
         </section>

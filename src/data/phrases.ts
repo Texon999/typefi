@@ -45,7 +45,7 @@ export const phrases: Phrase[] = [
     id: "heraclito-rio",
     category: "Filosofía",
     author: "Heráclito, filósofo",
-    source: "Idea atribuida",
+    source: "Paráfrasis de Platón, Crátilo 402a",
     text: "Nadie se baña dos veces en el mismo río.",
     reflection: "Todo cambia, y tú también. Date permiso para ser distinto.",
   },
