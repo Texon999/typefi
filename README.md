@@ -120,4 +120,4 @@ El movimiento reducido del sistema desactiva la animación continua del cielo. S
 
 ## Licencia
 
-El código propio de Typefi se ofrece bajo la licencia MIT. Los versículos añadidos están identificados como Reina-Valera 1909, traducción que [Open.Bible marca como de dominio público](https://open.bible/bibles/reina-valera-1909). La frase de *Vinland Saga* es una cita breve de Makoto Yukimura y no queda cubierta por la licencia del código. Revisa por separado los derechos de cualquier cita o traducción que añadas.
+El código original de Typefi se ofrece bajo la licencia MIT. Los versículos añadidos están identificados como Reina-Valera 1909, traducción que [Open.Bible marca como de dominio público](https://open.bible/bibles/reina-valera-1909). La frase de *Vinland Saga* es una cita breve de Makoto Yukimura; las citas atribuidas a terceros conservan sus derechos y no se relicencian con el código. Revisa por separado los derechos de cualquier cita o traducción que añadas.

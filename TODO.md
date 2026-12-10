@@ -53,4 +53,4 @@
 
 - [x] Se retiró la salida estática y el dominio temporal del entorno anterior.
 - [x] Se documentó el flujo de despliegue y el proyecto declara su versión mínima de Node.js.
-- [ ] Ejecutar pnpm typecheck y pnpm build antes del primer despliegue.
+- [x] Ejecutar `pnpm typecheck` y `pnpm build` antes del primer despliegue.
