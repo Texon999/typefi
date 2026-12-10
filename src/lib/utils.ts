@@ -5,7 +5,7 @@ export function normalizeText(value: string): string {
 }
 
 export function sameCharacter(a: string, b: string): boolean {
-  return a.toLocaleLowerCase("es") === b.toLocaleLowerCase("es");
+  return normalizeText(a).toLocaleLowerCase("es") === normalizeText(b).toLocaleLowerCase("es");
 }
 
 export function formatTime(seconds: number): string {

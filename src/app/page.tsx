@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import type { KeyboardEvent, ClipboardEvent } from "react";
 import { ReflectionModal } from "@/components/reflection/ReflectionModal";
 import { SceneCanvas } from "@/components/three/SceneCanvas";
@@ -34,7 +34,7 @@ export default function HomePage() {
 
   // La posición se toma antes de que el cursor avance: así cada destello nace
   // justo donde se acaba de escribir, aunque el render vaya por detrás.
-  const handleTypedInput = (value: string) => {
+  const handleTypedInput = useCallback((value: string) => {
     const caret = document.querySelector<HTMLElement>(".typing-caret");
     if (caret) {
       const rect = caret.getBoundingClientRect();
@@ -44,7 +44,7 @@ export default function HomePage() {
       };
     }
     handleInput(value);
-  };
+  }, [handleInput]);
 
   useEffect(() => {
     if (!completed) {
@@ -86,12 +86,17 @@ export default function HomePage() {
         return;
       }
       if (event.key.length === 1 && !event.ctrlKey && !event.metaKey && !event.altKey && !completed) {
-        inputRef.current?.focus({ preventScroll: true });
+        const input = inputRef.current;
+        if (input && document.activeElement !== input) {
+          event.preventDefault();
+          input.focus({ preventScroll: true });
+          handleTypedInput(input.value + event.key);
+        }
       }
     };
     window.addEventListener("keydown", onGlobalKeyDown);
     return () => window.removeEventListener("keydown", onGlobalKeyDown);
-  }, [completed, inputRef, repeatPhrase]);
+  }, [completed, handleTypedInput, inputRef, repeatPhrase]);
 
   const preventNavigationKeys = (event: KeyboardEvent<HTMLInputElement>) => {
     if (/^(Arrow|Home|End)/u.test(event.key)) event.preventDefault();
