@@ -2,28 +2,12 @@ import type { Phrase } from "@/types";
 
 export const phrases: Phrase[] = [
   {
-    id: "machado-caminante",
-    category: "Literatura",
-    author: "Antonio Machado, poeta",
-    source: "Proverbios y cantares",
-    text: "Caminante, no hay camino, se hace camino al andar.",
-    reflection: "No necesitas ver toda la ruta para dar el primer paso.",
-  },
-  {
     id: "seneca-tiempo",
     category: "Filosofía",
     author: "Séneca, filósofo",
     source: "Sobre la brevedad de la vida",
     text: "No es que tengamos poco tiempo, es que perdemos mucho.",
     reflection: "Antes de pedir más horas, observa en qué se van las que ya tienes.",
-  },
-  {
-    id: "nervo-en-paz",
-    category: "Literatura",
-    author: "Amado Nervo, poeta",
-    source: "En paz",
-    text: "Vida, nada me debes. Vida, estamos en paz.",
-    reflection: "La gratitud permite mirar lo vivido sin cuentas pendientes.",
   },
   {
     id: "benedetti-tactica",
