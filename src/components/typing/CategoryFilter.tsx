@@ -5,17 +5,16 @@ import type { CategoryFilterValue } from "@/types";
 
 interface CategoryFilterProps {
   value: CategoryFilterValue;
-  label: string;
   onChange: (value: CategoryFilterValue) => void;
 }
 
-export function CategoryFilter({ value, label, onChange }: CategoryFilterProps) {
+export function CategoryFilter({ value, onChange }: CategoryFilterProps) {
   return (
-    <label className="category-filter" title="Filtrar frases por categoría">
-      <span className="category-filter__label" aria-hidden="true">{label}</span>
+    <label className="category-filter">
       <select
         value={value}
-        aria-label={`Filtrar frases por categoría. Filtro actual: ${value}`}
+        aria-label="Filtrar frases por categoría"
+        title="Filtrar frases por categoría"
         onChange={(event) => onChange(event.target.value as CategoryFilterValue)}
       >
         <option value="Todas">Todas las frases</option>

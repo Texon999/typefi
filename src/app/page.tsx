@@ -116,7 +116,7 @@ export default function HomePage() {
       <main className="app-shell">
         <header className="app-header">
           <h1>Typefi</h1>
-          <CategoryFilter value={category} label={phrase.author} onChange={handleCategoryChange} />
+          <CategoryFilter value={category} onChange={handleCategoryChange} />
         </header>
 
         <section className="practice-panel" aria-label="Práctica de mecanografía">
