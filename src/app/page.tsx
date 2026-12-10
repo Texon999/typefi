@@ -141,7 +141,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <footer className="app-footer">Haz clic en la frase y escribe. Esc repite.</footer>
+        <footer className="app-footer">Respeta mayúsculas y acentos. Esc repite.</footer>
       </main>
 
       <ReflectionModal

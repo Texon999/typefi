@@ -44,7 +44,7 @@ pnpm start
 
 1. Haz clic en el área de la frase y escríbela. También puedes empezar a escribir para enfocar el campo.
 2. Elige **Todas las frases**, **Literatura**, **Filosofía** o **Biblia** en el selector superior.
-3. Las letras correctas y los errores se muestran mientras escribes. Corrige las letras marcadas para poder terminar la frase.
+3. Respeta mayúsculas y acentos. Las letras correctas y los errores se muestran mientras escribes; corrige las marcadas para terminar la frase.
 4. Al completar la frase aparece una reflexión y un resumen de velocidad, caracteres por minuto, precisión y tiempo.
 5. Elige **Repetir** o espera la cuenta regresiva para pasar a una frase aleatoria. Las frases no se repiten hasta recorrer las disponibles del filtro actual; después se vuelve a mezclar y se evita repetir la última siempre que haya más de una.
 
