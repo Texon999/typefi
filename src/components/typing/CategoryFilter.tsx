@@ -11,6 +11,9 @@ interface CategoryFilterProps {
 export function CategoryFilter({ value, onChange }: CategoryFilterProps) {
   return (
     <label className="category-filter">
+      <span className="category-filter__label" aria-hidden="true">
+        {value === "Todas" ? "Todas las frases" : value}
+      </span>
       <select
         value={value}
         aria-label="Filtrar frases por categoría"
