@@ -46,7 +46,7 @@ pnpm start
 2. Elige **Todas las frases**, **Literatura**, **Filosofía** o **Biblia** en el selector superior.
 3. Las letras correctas y los errores se muestran mientras escribes. Corrige las letras marcadas para poder terminar la frase.
 4. Al completar la frase aparece una reflexión y un resumen de velocidad, caracteres por minuto, precisión y tiempo.
-5. Elige **Repetir** o espera la cuenta regresiva para pasar a la siguiente frase.
+5. Elige **Repetir** o espera la cuenta regresiva para pasar a una frase aleatoria. Las frases no se repiten hasta recorrer las disponibles del filtro actual; después se vuelve a mezclar y se evita repetir la última siempre que haya más de una.
 
 Pulsa **Esc** para reiniciar la frase actual. No se permite pegar texto en el campo de práctica.
 
@@ -120,4 +120,4 @@ El movimiento reducido del sistema desactiva la animación continua del cielo. S
 
 ## Licencia
 
-El código original de Typefi se ofrece bajo la licencia MIT. Los versículos añadidos están identificados como Reina-Valera 1909, traducción que [Open.Bible marca como de dominio público](https://open.bible/bibles/reina-valera-1909). La frase de *Vinland Saga* es una cita breve de Makoto Yukimura; las citas atribuidas a terceros conservan sus derechos y no se relicencian con el código. Revisa por separado los derechos de cualquier cita o traducción que añadas.
+El código original de Typefi se ofrece bajo la licencia MIT. Los versículos añadidos están identificados como Reina-Valera 1909, traducción que [Open.Bible marca como de dominio público](https://open.bible/bibles/reina-valera-1909). Las citas de Mario Benedetti y *Vinland Saga* son fragmentos breves atribuidos a sus autores; no se relicencian con el código. La [Fundación Mario Benedetti indica que administra los derechos de autor de su obra](https://fundacionmariobenedetti.uy/su-obra/). Revisa por separado los derechos de cualquier cita o traducción que añadas.
